@@ -1,5 +1,49 @@
 [
   {
+    "version": "26.15.1",
+    "stable": true,
+    "lts": "Lithium",
+    "release_url": "https://github.com/actions/node-versions/releases/tag/26.15.1-50210310702",
+    "files": [
+      {
+        "filename": "node-26.15.1-darwin-arm64.tar.gz",
+        "arch": "arm64",
+        "platform": "darwin",
+        "download_url": "https://github.com/actions/node-versions/releases/download/26.15.1-50210310702/node-26.15.1-darwin-arm64.tar.gz"
+      },
+      {
+        "filename": "node-26.15.1-darwin-x64.tar.gz",
+        "arch": "x64",
+        "platform": "darwin",
+        "download_url": "https://github.com/actions/node-versions/releases/download/26.15.1-50210310702/node-26.15.1-darwin-x64.tar.gz"
+      },
+      {
+        "filename": "node-26.15.1-linux-arm64.tar.gz",
+        "arch": "arm64",
+        "platform": "linux",
+        "download_url": "https://github.com/actions/node-versions/releases/download/26.15.1-50210310702/node-26.15.1-linux-arm64.tar.gz"
+      },
+      {
+        "filename": "node-26.15.1-linux-x64.tar.gz",
+        "arch": "x64",
+        "platform": "linux",
+        "download_url": "https://github.com/actions/node-versions/releases/download/26.15.1-50210310702/node-26.15.1-linux-x64.tar.gz"
+      },
+      {
+        "filename": "node-26.15.1-win32-arm64.7z",
+        "arch": "arm64",
+        "platform": "win32",
+        "download_url": "https://github.com/actions/node-versions/releases/download/26.15.1-50210310702/node-26.15.1-win32-arm64.7z"
+      },
+      {
+        "filename": "node-26.15.1-win32-x64.7z",
+        "arch": "x64",
+        "platform": "win32",
+        "download_url": "https://github.com/actions/node-versions/releases/download/26.15.1-50210310702/node-26.15.1-win32-x64.7z"
+      }
+    ]
+  },
+  {
     "version": "26.15.0",
     "stable": true,
     "lts": "Lithium",
